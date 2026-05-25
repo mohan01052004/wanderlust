@@ -9,6 +9,8 @@ const userSchema = new Schema({
         unique: true
     }
 });
+
+//username and password mongoose does
 userSchema.plugin(passportLocalMongoose);
 
 module.exports = mongoose.model("User", userSchema);
